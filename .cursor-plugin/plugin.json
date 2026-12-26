@@ -1,0 +1,22 @@
+{
+  "name": "easy-fields",
+  "displayName": "Easy Fields",
+  "version": "1.2.9",
+  "description": "Build WordPress blocks and whole websites with the Easy Fields plugin: real blocks, checked fields, pages the owner can edit without AI.",
+  "author": {
+    "name": "UnleashWP"
+  },
+  "publisher": "UnleashWP",
+  "homepage": "https://www.unleash-wp.com/en/plugins/easy-fields/",
+  "repository": "https://github.com/unleash-wp/easy-fields-cursor",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "Developer Tools",
+  "keywords": [
+    "wordpress",
+    "gutenberg",
+    "blocks",
+    "fields",
+    "website"
+  ]
+}
